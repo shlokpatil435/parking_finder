@@ -16,9 +16,6 @@ An Android application that helps users find nearby available parking spots in r
 - REST API (Retrofit)
 - XML Layouts
 
-## Screenshots
-(Add screenshots here)
-
 ## Installation
 1. Clone the repo
 2. Open in Android Studio
